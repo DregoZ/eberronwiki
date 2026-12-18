@@ -54,8 +54,28 @@
       "type": "info",
       "variant": "note",
       "content":
-        "**Bombas Pulverizadoras**\n\n*Una ampolla de fino cristal que revienta al ser lanzada contra una superficie dura, esparciendo en una nube el polvillo del interior.* \n\nUsa la acción [Utilizar] para arrojar una ampolla hasta a 15' de distancia. El polvo forma una nube de 5' que permanece hasta el comienzo de tu siguiente turno o sea disipada por un efecto apropiado, como por ejemplo una ráfaga de viento.\n\nUna criatura que entre o comience su turno en la nube deberá superar una TS de Constitución (8 + INT + competencia) o quedará Intoxicada.\n\nUna criatura intoxicada por este veneno repite la TS al comienzo de su turno, y debe superar 2 para terminar el efecto."
-
+        "**Bombas Pulverizadoras**\n\n*Una ampolla de fino cristal que revienta al ser lanzada contra una superficie dura, esparciendo en una nube el polvillo del interior.* \n\nUsa la acción [Utilizar] para arrojar una ampolla hasta a 15' de distancia. El polvo forma una nube de 5' que permanece hasta el comienzo de tu siguiente turno o sea disipada por un efecto apropiado, como por ejemplo una ráfaga de viento.\n\nUna criatura que entre o comience su turno en la nube deberá superar una TS de Constitución (8 + INT + competencia) o quedará Intoxicada durante 1 hora.\n\nUna criatura intoxicada por este veneno repite la TS al comienzo de cada uno de su turnos, y debe superar 2 para terminar el efecto."
+    },
+    {
+      "id": "sep1",
+      "type": "separator"
+    },
+    {
+      "id": "t2",
+      "type": "text",
+      "title": "Tintura de Orquídea de Mabar",
+      "content": [
+        "*Tras un largo proceso de maceración, se puede obtener una tintura color miel, amarga y muy alcohólica. Con el tratamiento adecuado se puede obtener un veneno casi indetectable al gusto.*",
+        "Contacto. 100po",
+        "La tintura se puede camuflar en una comida o bebida. Cuando una criatura ingiere una dosis de esta tintura, debe superar una TS Constitución DC (8 + INT + competencia) o quedará Intoxicada durante 1 hora.\n\nUna criatura Intoxicada por la Tintura quedará también Inconsciente."
+      ]
+    },
+    {
+      "id": "t3",
+      "type": "info",
+      "variant": "lore",
+      "content":
+      "Lunara quedó satisfecha con el veneno karrnathi usado para neutralizar al Bicho. Esta tintura es la primera de las versiones propias de esa mezcla, a partir de procesos menos convencionales y unos recursos más ajustados."
     },
     {
       "id": "r4",

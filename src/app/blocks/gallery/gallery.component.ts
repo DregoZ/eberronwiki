@@ -1,6 +1,6 @@
-import {Component, input} from '@angular/core';
-import {CommonModule} from '@angular/common';
-import {GalleryBlock, ImageBlock} from '../../core/models/block.model';
+import { Component, input } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { GalleryBlock, ImageBlock } from '../../core/models/block.model';
 
 /**
  * Gallery component: shows a collection of ImageBlock objects in a responsive 2‑column grid.
@@ -95,6 +95,17 @@ import {GalleryBlock, ImageBlock} from '../../core/models/block.model';
       .overlay-content img {
         max-height: 70vh;
         object-fit: contain;
+      }
+
+      .overlay-caption {
+        margin-top: 1rem;
+        color: #f7f4ef;
+        font-size: 1rem;
+        font-weight: 500;
+        text-align: center;
+        max-width: 80vw;
+        line-height: 1.5;
+        text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
       }
 
       .close-btn {

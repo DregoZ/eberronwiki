@@ -109,7 +109,7 @@
     {
       "id": "t4",
       "type": "text",
-      "title": "IV - La gran estafa Callestana",
+      "title": "IV - Callestan Connection",
       "content": [
         "Había llegado el momento de subir la apuesta. Los beneficios de la compra de deudas merecían una celebración, así que con Quincho a un lado y Miss Teriossa al otro, Mel se sumergió en noches repletas de copas, timbas y conversaciones a media voz. Quincho explicaba que algunas deudas valían mucho más de lo que decía el papel mientras se bebía una jarra en dos tragos. Mientras tanto, Miss embaucaba a un beodo prestamista dispuesto a deshacerse de una nueva cartera de deudas. Era la oportunidad perfecta para golpear a los Daask donde más les dolía. Nada de monedas: esta vez le arrebatarían un negocio.",
         "Mel invirtió buena parte de las ganancias previas en comprar varias deudas, convencida de que podría adelantarse a los Daask y obligarlos a negociar. Pero algunas ya estaban comprometidas con los matones de Callestan, otras resultaron mucho menos rentables de lo que prometían los documentos y varios deudores, al enterarse de que sus acreedores habían cambiado, sencillamente desaparecieron.",
@@ -122,6 +122,27 @@
       "type": "info",
       "variant": "note",
       "content": "**Resultado**: El negocio no ha salido bien y pierdes 50po. Ahora, los Daask saben quien eres y con quien te juntas.\n\nLa relación con Miss mejora."
+    },
+    {
+      "type": "separator"
+    },
+    {
+      "id": "t4",
+      "type": "text",
+      "title": "V - Uno de los suyos",
+      "content": [
+        "El tipo del bigote y los zapatos en punta no dejaba de gritar a escasos centímetros de la cara de Mel. La cabeza le daba vueltas, cada vez más deprisa, mientras intentaba ordenar los acontecimientos que la habían llevado hasta el frío suelo de la cocina en miniatura de quién sabe qué hospicio de mala muerte.",
+        "—Camarero, la última cerveza estaba mala... ¿Y por qué esta cocina es tan pequeña?",
+        "Una docena de ojitos encabronados se clavaron inmediatamente en ella.",
+        "Parece que los Daask no eran los únicos al tanto de los «negocios» de Mel y compañía. Estos pequeños hijoputas también sabían lo que se cocía en sus barrios. Sin entender del todo el confuso pastiche de talentino y común en el que discutían, la idea general se resumía en que los Daask sabían que Quincho, también presente, era un Boromar, y eso había puesto a la *organización* en alerta.",
+        "La negociación fue breve. Los Boromar resultaron ser unos cabroncetes difícilmente amilanables y bastante buenos extorsionando. Por suerte, compartían la animadversión de Mel hacia los Daask y sus negocios, que casualmente también los perjudicaban. Las condiciones eran sencillas: nada de involucrarse en disputas que pudieran salpicar abiertamente a los Boromar. A cambio, Mel tendría acceso a ciertos favores. Luego estaba el asunto de la red de narcotráfico y deudas que tendría que destapar, pero ya pensarían en eso cuando salieran de aquel mini-secuestro."
+      ]
+    },
+    {
+      "id": "i5",
+      "type": "info",
+      "variant": "note",
+      "content": "**Resultado**: Los Boromar están al tanto de tus negocios encubiertos, y quieren emplear de tus habilidades para frenar la expansión territorial de los Daask. Te piden que *colabores* con ellos para cortar el suministro de narcóticos y cobro de deudas que están estableciendo en el barrio de Callestan.\n\n**Objetivos:** \n\n    · Averiguar quién es el intermediario y donde se reúnen. \n\n    · Identificar o sabotear un cargamento o una operación comercial importante. \n\n    · Facilitar que los Boromar intercepten la mercancía o se hagan con alguno de sus contactos. \n\nA cambio, los Boromar te ofrecerán *protección informal, acceso a contactos y comerciantes exclusivos, oportunidades de negocio e información privilegiada*. \n\nSegún como se desarrolle esta trama, la acción podría desembocar en una aventura especial."
     },
     {
       "id": "r4",
